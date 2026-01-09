@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUAZAMMMIR | UiTM REMBAU</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="preloader">
+        <div class="loader-text">SYSTEM INITIALIZING...</div>
+        <div class="loader-bar"><div class="bar-fill"></div></div>
+    </div>
+
+    <audio id="bg-music" loop>
+        <source src="Audio/mirae-kokoro.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="sound-toggle" onclick="toggleSound()">
+        <div class="equalizer">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        <span class="sound-text">SOUND OFF</span>
+    </div>
+
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="close-btn">×</span>
+        <img id="lightbox-img" src="" alt="Expanded View">
+    </div>
+
+    <div class="noise-overlay"></div>
+    <div class="aurora-ambient"></div>
+    <div id="particles-js"></div>
+
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">MUAZAMMMIR PORTFOLIO<span class="dot">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about" class="hover-link">About</a></li>
+                <li><a href="#skills" class="hover-link">Skills</a></li>
+                <li><a href="#experience" class="hover-link">Experience</a></li>
+                <li><a href="#gallery" class="hover-link">Gallery</a></li>
+                <li><a href="#contact-form" class="hover-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="about" class="hero-section">
+        <div class="container">
+            <table class="layout-table">
+                <tr>
+                    <td class="hero-text-cell">
+                        <div class="hero-text">
+                            <div class="status-badge"><span class="ping-dot"></span> AVAILABLE FOR WORK</div>
+                            <h1 class="hero-title"><span class="outline-text">INFORMATION SCIENCE</span><br>STUDENT</h1>
+                            <h2 class="hero-subtitle">I AM <span class="gradient-text" id="hacker-text" data-value="MUAZAMMMIR">MUAZAMMMIR</span></h2>
+                            <p class="hero-desc">
+                                Bridging the gap between <b>Theoretical IT Knowledge</b> and <b>Practical Application</b>. 
+                                I strongly believe technology should empower, not frustrate.
+                            </p>
+                            <div class="hero-btns">
+                                <a href="#experience" class="btn-primary magnetic">View Experiences</a>
+                                <a href="https://github.com/MUAZ-05" target="_blank" class="btn-ghost magnetic">GitHub</a>
+                            </div>
+                        </div>
+                    </td>
+                    
+                    <td class="hero-visual-cell">
+                        <div class="hero-visual" data-tilt data-tilt-full-page-listening>
+                            <div class="glass-card">
+                                <div class="card-glow"></div>
+                                <img src="Images/cyber-bg.gif" class="bg-texture" alt="Cyber Texture">
+                                <img src="Images/my-photo1.JPG" class="profile-img" alt="Muazammmir Profile">
+                                <div class="float-tag"><span>MUAZ</span></div>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </header>
+
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                MULTIMEDIA  ///  INTERMIDIATE CODING  ///  UI/UX DESIGN  ///  HARDWARE MAINTENANCE  ///  EDITING  ///  
+                MULTIMEDIA  ///  INTERMIDIATE CODING  ///  UI/UX DESIGN  ///  HARDWARE MAINTENANCE  ///  EDITING  ///
+            </div>
+        </div>
+    </div>
+
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-heading">SKILLS</h2>
+            <table class="grid-table" id="skills-container">
+                <tr>
+                    <td class="grid-cell large-cell" colspan="2">
+                        <div class="bento-card large spotlight" data-tilt>
+                            <div class="bento-content">
+                                <div class="icon-circle"><svg viewBox="0 0 24 24"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.336 3.421-2.91.733-2.89-.734-.189-1.903H5.842l.354 4.542 5.795 1.543 5.86-1.545 1.054-9.728H8.531z"/></svg></div>
+                                <h3>HTML5 & Semantics</h3>
+                                <p>Structural foundation for modern web apps.</p>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="grid-cell">
+                        <div class="bento-card spotlight" data-tilt>
+                            <div class="bento-content">
+                                <div class="icon-circle"><svg viewBox="0 0 24 24"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.336 3.421-2.91.733-2.89-.734-.189-1.903H5.842l.354 4.542 5.795 1.543 5.86-1.545 1.054-9.728H8.531z" style="transform: rotate(180deg); transform-origin: center;"/></svg></div>
+                                <h3>CSS3</h3>
+                                <p>Advanced styling & animations.</p>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="grid-cell">
+                        <div class="bento-card spotlight" data-tilt>
+                            <div class="bento-content">
+                                <div class="icon-circle"><svg viewBox="0 0 24 24"><path d="M12.005 13.923c-1.42 0-2.434-.33-2.812-.518 0 0-.174-.086-.184.14-.01.21.32.744.32.744 1.258.643 3.033.723 3.992.428.0 0 .285-.098.243-.323-.052-.27-.585-.47-.585-.47s-.456-.002-.974 0zm-2.427 1.408c.55.796 2.658.91 3.93.58 0 0 .3-.075.253-.323-.047-.25-.664-.403-.664-.403s-1.123.366-2.584.22c0 0-.435-.05-.623.102-.19.15.064.444.064.444s-.502-.27-.376.62zm.32 1.34s.547.666 2.822.612c0 0 .543-.024.473-.32-.07-.302-.756-.37-.756-.37s-1.11.37-2.678.028c0 0-.46-.107-.587.094-.127.202.726.044.726.044zM10.22 23.3c-2.716 0-3.352-1.38-3.352-1.38s-.184-.664.936-.664c1.118 0 2.228.328 3.846.328 2.067 0 3.737-.468 4.67-.933 0 0 .432-.22.56.126.13.345-.303.748-.303.748-1.537 1.066-4.04 1.775-6.357 1.775z"/></svg></div>
+                                <h3>JAVA</h3>
+                                <p>Object Oriented Logic.</p>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="grid-cell large-cell" colspan="4">
+                        <div class="bento-card large spotlight" data-tilt>
+                            <div class="bento-content">
+                                <div class="icon-circle"><svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2M12 11V15H16V13H14V11H12Z"/></svg></div>
+                                <h3>AWS PartyRock</h3>
+                                <p>Generative AI & Cloud Computing.</p>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-heading">PROJECT EVIDENCE</h2>
+            <table class="stack-table" id="evidence-container">
+                <tr>
+                    <td class="stack-cell half-width">
+                        <div class="evidence-card spotlight">
+                            <div class="evidence-img"><img src="Images/server.jpg" alt="Server Room"></div>
+                            <div class="evidence-text">
+                                <div class="meta-tags"><span class="pill">INFRASTRUCTURE</span><span class="year">2025</span></div>
+                                <h3>Server Room Deployment</h3>
+                                <p>Executed physical server installation, rack mounting, and structured cabling for the hospital data center.</p>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="stack-cell half-width">
+                        <div class="evidence-card spotlight">
+                            <div class="evidence-img"><img src="Images/repair.jpg" alt="Repair"></div>
+                            <div class="evidence-text">
+                                <div class="meta-tags"><span class="pill">MAINTENANCE</span><span class="year">2025</span></div>
+                                <h3>PC Hardware Diagnostics</h3>
+                                <p>Routine hardware troubleshooting, component upgrades (RAM/SSD), and thermal optimization.</p>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="stack-cell half-width">
+                        <div class="evidence-card spotlight">
+                            <div class="evidence-img"><img src="Images/system.jpg" alt="Multimedia"></div>
+                            <div class="evidence-text">
+                                <div class="meta-tags"><span class="pill">MULTIMEDIA</span><span class="year">2025</span></div>
+                                <h3>System Launch Design</h3>
+                                <p>Designed the visual identity and presentation for the official launch of the hospital management system.</p>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="stack-cell half-width">
+                        <div class="evidence-card spotlight">
+                            <div class="evidence-img"><img src="Images/podcast.jpg" alt="Live Stream"></div>
+                            <div class="evidence-text">
+                                <div class="meta-tags"><span class="pill">BROADCASTING</span><span class="year">2025</span></div>
+                                <h3>Live Event Engineering</h3>
+                                <p>Technical lead for AV setups, ensuring stable video feeds for critical hospital events.</p>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="stack-cell full-width" colspan="2">
+                        <div class="evidence-card spotlight">
+                            <div class="evidence-img"><img src="Images/award.jpg" alt="Award"></div>
+                            <div class="evidence-text">
+                                <div class="meta-tags"><span class="pill">AWARD</span><span class="year">2022</span></div>
+                                <h3>Best Web Design</h3>
+                                <p>Recipient of the UI/UX Excellence Award (Secondary Level) for outstanding interface design.</p>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <section id="gallery" class="section">
+        <div class="container">
+            <h2 class="section-heading">MY GALLERY</h2>
+            <table class="gallery-table">
+                <tr>
+                    <td class="gallery-cell">
+                        <div class="gallery-box" onclick="openModal(this)">
+                            <img src="Images/me1.jpg" alt="Me 1">
+                            <div class="overlay-icon">+</div>
+                        </div>
+                    </td>
+                    <td class="gallery-cell">
+                        <div class="gallery-box" onclick="openModal(this)">
+                            <img src="Images/me2.jpg" alt="Me 2">
+                            <div class="overlay-icon">+</div>
+                        </div>
+                    </td>
+                    <td class="gallery-cell">
+                        <div class="gallery-box" onclick="openModal(this)">
+                            <img src="Images/me3.jpg" alt="Me 3">
+                            <div class="overlay-icon">+</div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="gallery-cell">
+                        <div class="gallery-box" onclick="openModal(this)">
+                            <img src="Images/me4.jpg" alt="Me 4">
+                            <div class="overlay-icon">+</div>
+                        </div>
+                    </td>
+                    <td class="gallery-cell">
+                        <div class="gallery-box" onclick="openModal(this)">
+                            <img src="Images/me5.jpg" alt="Me 5">
+                            <div class="overlay-icon">+</div>
+                        </div>
+                    </td>
+                    <td class="gallery-cell">
+                        <div class="gallery-box" onclick="openModal(this)">
+                            <img src="Images/me6.jpg" alt="Me 6">
+                            <div class="overlay-icon">+</div>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <section id="location" class="section">
+        <div class="container">
+            <h2 class="section-heading">LOCATION</h2>
+            <div class="map-wrapper spotlight" data-tilt>
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63746.58623773172!2d101.7504229676779!3d2.980641695427219!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cdca6d2e959955%3A0x643c49007357d605!2sKajang%2C%20Selangor!5e0!3m2!1sen!2smy!4v1703608000000!5m2!1sen!2smy" 
+                    width="100%" height="350" 
+                    style="border:0;" 
+                    allowfullscreen="" loading="lazy">
+                </iframe>
+                <div class="location-tag">
+                    <div class="ping-dot"></div> BASE: KAJANG, SELANGOR
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-heading">EDUCATION</h2>
+            <table class="grid-table">
+                <tr>
+                    <td class="grid-cell">
+                        <div class="edu-card spotlight">
+                            <span class="edu-year">2026</span>
+                            <h3>UiTM (Diploma)</h3>
+                            <p>Information Management</p>
+                            <div class="edu-status">Dean's List Award</div>
+                        </div>
+                    </td>
+                    <td class="grid-cell">
+                        <div class="edu-card spotlight">
+                            <span class="edu-year">2022</span>
+                            <h3>SMK Sultan Abdul Aziz Shah</h3>
+                            <p>Secondary Education</p>
+                            <div class="edu-status">Graduated (SPM)</div>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <section id="contact-form" class="section">
+        <div class="container">
+            <table class="layout-table contact-table">
+                <tr>
+                    <td class="contact-left-cell">
+                        <div class="contact-left">
+                            <h2 class="huge-text">Excited to <br> know more?</h2>
+                            <h2 class="huge-text outline">Let's <br> talk!</h2>
+                        </div>
+                    </td>
+                    <td class="contact-right-cell">
+                        <form class="contact-right" action="mailto:muazammmir@gmail.com" method="POST" enctype="text/plain">
+                            <div class="input-group">
+                                <label>Name</label>
+                                <input type="text" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="input-group">
+                                <label>Email</label>
+                                <input type="email" name="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="input-group">
+                                <label>Message</label>
+                                <textarea name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                            </div>
+                            <button type="submit" class="submit-btn magnetic">SEND MESSAGE</button>
+                        </form>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="yellow-bar">
+                <div class="footer-quote">
+                    <p>“A developer is never late, nor is he early, he commits precisely when he means to.”</p>
+                </div>
+                <div class="footer-icons">
+                    <a href="https://github.com/MUAZ-05" target="_blank" title="GitHub">
+                        <svg viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    </a>
+                    <a href="mailto:muazammmir@gmail.com" title="Email Me">
+                        <svg viewBox="0 0 24 24"><path d="M0 3v18h24v-18h-24zm6.623 7.929l-4.623 5.712v-11.174l4.623 5.462zm12.008 7.558l-2.98-3.724-2.545 2.901-1.106 1.26-1.106-1.26-2.545-2.901-2.98 3.724h13.262zm-1.931-1.846l4.623-5.462v11.174l-4.623-5.712zm-9.422-4.008l4.722 5.38 4.722-5.38 4.542 5.367h-18.528l4.542-5.367zm9.422-5.633h-12.008l6.004 6.843 6.004-6.843z"/></svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-copyright">
+                <p>© 2025 MUAZAMMMIR. All Rights Reserved.</p>
+                <p>Last Updated 7 January 2025 - Wednesday.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+    <script>
+        // SOUND TOGGLE
+        function toggleSound() {
+            var audio = document.getElementById("bg-music");
+            var btn = document.querySelector(".sound-toggle");
+            var text = document.querySelector(".sound-text");
+            
+            if (audio.paused) {
+                audio.play();
+                btn.classList.add("playing");
+                text.innerText = "SOUND ON";
+            } else {
+                audio.pause();
+                btn.classList.remove("playing");
+                text.innerText = "SOUND OFF";
+            }
+        }
+
+        // LIGHTBOX
+        function openModal(element) {
+            const modal = document.getElementById("lightbox");
+            const modalImg = document.getElementById("lightbox-img");
+            const img = element.querySelector("img");
+            modal.style.display = "flex";
+            modalImg.src = img.src;
+            setTimeout(() => { modal.style.opacity = "1"; }, 10);
+        }
+        function closeLightbox() {
+            const modal = document.getElementById("lightbox");
+            modal.style.opacity = "0";
+            setTimeout(() => { modal.style.display = "none"; }, 300);
+        }
+
+        // PRELOADER
+        window.addEventListener("load", () => {
+            setTimeout(() => {
+                document.querySelector(".preloader").classList.add("hidden");
+            }, 1000);
+        });
+
+        // SMOOTH SCROLL
+        const lenis = new Lenis({ duration: 1.2, easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), smooth: true });
+        function raf(time) { lenis.raf(time); requestAnimationFrame(raf); }
+        requestAnimationFrame(raf);
+
+        // CURSOR
+        const cursor = document.querySelector('.cursor');
+        const follower = document.querySelector('.cursor-follower');
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.transform = `translate3d(${e.clientX}px, ${e.clientY}px, 0)`;
+            follower.style.transform = `translate3d(${e.clientX}px, ${e.clientY}px, 0)`;
+        });
+
+        // PARTICLES
+        particlesJS("particles-js", {
+            "particles": { "number": { "value": 40 }, "color": { "value": "#ffffff" }, "shape": { "type": "circle" }, "opacity": { "value": 0.2 }, "size": { "value": 2 }, "move": { "enable": true, "speed": 0.5 } },
+            "interactivity": { "detect_on": "canvas", "events": { "onhover": { "enable": false } } }
+        });
+
+        // ANIMATIONS
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => { if (entry.isIntersecting) entry.target.classList.add('active'); });
+        });
+        document.querySelectorAll('.evidence-card, .bento-card, .edu-card, .gallery-box').forEach((el) => observer.observe(el));
+
+        // SPOTLIGHT
+        const cards = document.querySelectorAll(".spotlight, .gallery-box");
+        const sections = [document.getElementById("skills"), document.getElementById("experience"), document.getElementById("gallery")];
+        sections.forEach(section => {
+            if(section) {
+                section.onmousemove = e => {
+                    for(const card of cards) {
+                        const rect = card.getBoundingClientRect(),
+                              x = e.clientX - rect.left,
+                              y = e.clientY - rect.top;
+                        card.style.setProperty("--mouse-x", `${x}px`);
+                        card.style.setProperty("--mouse-y", `${y}px`);
+                    };
+                }
+            }
+        });
+
+        // HACKER TEXT
+        const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+        let interval = null;
+        document.querySelector("#hacker-text").onmouseover = event => {  
+            let iteration = 0;
+            clearInterval(interval);
+            interval = setInterval(() => {
+                event.target.innerText = event.target.innerText.split("").map((letter, index) => {
+                    if(index < iteration) return event.target.dataset.value[index];
+                    return letters[Math.floor(Math.random() * 26)]
+                }).join("");
+                if(iteration >= event.target.dataset.value.length){ clearInterval(interval); }
+                iteration += 1 / 3;
+            }, 30);
+        }
+    </script>
+</body>
+</html>
